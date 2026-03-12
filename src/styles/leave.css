@@ -1,0 +1,186 @@
+.leave-widget {
+  background: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.leave-head h3 {
+  margin: 0 0 6px;
+}
+
+.leave-head p {
+  margin: 0 0 14px;
+  color: #4d637a;
+  font-size: 14px;
+}
+
+.leave-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.leave-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #29435c;
+}
+
+.leave-form label.full {
+  grid-column: 1 / -1;
+}
+
+.leave-form input,
+.leave-form select,
+.leave-form textarea {
+  border: 1px solid #d4e0eb;
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 14px;
+}
+
+.leave-form input[type="file"] {
+  padding: 6px 8px;
+  background: #e6f7ff;
+  border-color: #8fd3ff;
+  color: #0f4660;
+}
+
+.leave-form input[type="file"]::file-selector-button {
+  border: 1px solid #5ab2ff;
+  background: linear-gradient(180deg, #63c6ff 0%, #2fa3ff 100%);
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.leave-form input[type="file"]::file-selector-button:hover {
+  background: linear-gradient(180deg, #6dd0ff 0%, #2a9bff 100%);
+}
+
+.leave-form button {
+  grid-column: 1 / -1;
+  border: none;
+  border-radius: 10px;
+  background: #0c9a6a;
+  color: #ffffff;
+  padding: 11px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.leave-form button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.leave-history {
+  margin-top: 14px;
+  border-top: 1px solid #eef3f8;
+  padding-top: 12px;
+}
+
+.leave-history h4 {
+  margin: 0 0 8px;
+}
+
+.leave-history ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.leave-history li {
+  border: 1px solid #e6edf5;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.status {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.status.pending {
+  background: #fff6de;
+  color: #9b6a00;
+}
+
+.status.approved {
+  background: #e6f7ef;
+  color: #0d7b4b;
+}
+
+.status.rejected {
+  background: #fdeaea;
+  color: #af2b2b;
+}
+
+.muted {
+  color: #6b8198;
+}
+
+@media (max-width: 820px) {
+  .leave-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+html[data-theme='dark'] .leave-widget {
+  background: var(--panel);
+  border-color: var(--line);
+  color: var(--text-main);
+}
+
+html[data-theme='dark'] .leave-head p,
+html[data-theme='dark'] .leave-form label,
+html[data-theme='dark'] .leave-history h4,
+html[data-theme='dark'] .leave-history li,
+html[data-theme='dark'] .muted {
+  color: var(--text-main);
+}
+
+html[data-theme='dark'] .leave-form input,
+html[data-theme='dark'] .leave-form select,
+html[data-theme='dark'] .leave-form textarea {
+  background: #0f1f28;
+  border-color: var(--line);
+  color: var(--text-main);
+}
+
+html[data-theme='dark'] .leave-form input[type="file"] {
+  background: #0f1f28;
+  border-color: var(--line);
+  color: var(--text-main);
+}
+
+html[data-theme='dark'] .leave-form input[type="file"]::file-selector-button {
+  border-color: #1aa6c9;
+  background: linear-gradient(180deg, #2dbbdc 0%, #178fb0 100%);
+  color: #e6f7ff;
+}
+
+html[data-theme='dark'] .leave-history {
+  border-top-color: var(--line);
+}
+
+html[data-theme='dark'] .leave-history li {
+  background: var(--panel-2);
+  border-color: var(--line);
+}

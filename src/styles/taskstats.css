@@ -1,0 +1,59 @@
+.task-stats {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-stats h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.stats-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.stats-chart {
+  display: flex;
+  justify-content: center;
+}
+
+.stats-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stats-info p {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+.stats-info strong {
+  color: #333;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .stats-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+html[data-theme='dark'] .task-stats {
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  color: var(--text-main);
+}
+
+html[data-theme='dark'] .task-stats h3,
+html[data-theme='dark'] .stats-info p,
+html[data-theme='dark'] .stats-info strong {
+  color: var(--text-main);
+}

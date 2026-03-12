@@ -1,0 +1,16 @@
+.language-switcher {
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #6f7bf7 0%, #8a44c6 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  min-width: 66px;
+}
+
+.language-switcher:hover {
+  filter: brightness(1.05);
+}
